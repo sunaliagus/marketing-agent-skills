@@ -1,6 +1,6 @@
 ---
 name: email-funnel
-description: Design welcome, nurture, and launch email sequences that sell without spamming.
+description: "Design welcome, nurture, and launch email sequences that sell without spamming."
 ---
 
 # Email Funnel

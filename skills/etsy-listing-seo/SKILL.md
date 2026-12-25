@@ -1,6 +1,6 @@
 ---
 name: etsy-listing-seo
-description: Optimize Etsy listings: titles, tags, attributes, and photos that rank and convert.
+description: "Optimize Etsy listings: titles, tags, attributes, and photos that rank and convert."
 ---
 
 # Etsy Listing Seo

@@ -1,6 +1,6 @@
 ---
 name: keyword-research
-description: Build intent-mapped keyword clusters that match pages to real demand.
+description: "Build intent-mapped keyword clusters that match pages to real demand."
 ---
 
 # Keyword Research

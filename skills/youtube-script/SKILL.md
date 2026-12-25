@@ -1,6 +1,6 @@
 ---
 name: youtube-script
-description: Write YouTube scripts and Shorts hooks that retain viewers.
+description: "Write YouTube scripts and Shorts hooks that retain viewers."
 ---
 
 # Youtube Script

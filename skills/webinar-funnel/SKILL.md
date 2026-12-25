@@ -1,6 +1,6 @@
 ---
 name: webinar-funnel
-description: Plan webinar funnels: registration, reminder, presentation, offer, replay.
+description: "Plan webinar funnels: registration, reminder, presentation, offer, replay."
 ---
 
 # Webinar Funnel

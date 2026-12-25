@@ -1,6 +1,6 @@
 ---
 name: brand-voice
-description: Define and apply a consistent brand voice across channels.
+description: "Define and apply a consistent brand voice across channels."
 ---
 
 # Brand Voice

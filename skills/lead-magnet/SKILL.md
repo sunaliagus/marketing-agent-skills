@@ -1,6 +1,6 @@
 ---
 name: lead-magnet
-description: Design a lead magnet plus its landing and delivery flow.
+description: "Design a lead magnet plus its landing and delivery flow."
 ---
 
 # Lead Magnet

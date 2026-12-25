@@ -1,6 +1,6 @@
 ---
 name: linkedin-post
-description: Write hook-first LinkedIn posts engineered for dwell time, saves, and real comments.
+description: "Write hook-first LinkedIn posts engineered for dwell time, saves, and real comments."
 ---
 
 # Linkedin Post

@@ -1,6 +1,6 @@
 ---
 name: rubric-design
-description: Design evaluation rubrics for AI responses: criteria, scales, anchors, critical failures.
+description: "Design evaluation rubrics for AI responses: criteria, scales, anchors, critical failures."
 ---
 
 # Rubric Design

@@ -1,6 +1,6 @@
 ---
 name: pinterest-traffic
-description: Drive Pinterest traffic to listings, blogs, and lead magnets with searchable pins.
+description: "Drive Pinterest traffic to listings, blogs, and lead magnets with searchable pins."
 ---
 
 # Pinterest Traffic

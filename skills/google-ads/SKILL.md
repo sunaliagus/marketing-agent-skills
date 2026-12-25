@@ -1,6 +1,6 @@
 ---
 name: google-ads
-description: Plan Google Ads search campaigns: intent keywords, ad copy, landing match, budget rules.
+description: "Plan Google Ads search campaigns: intent keywords, ad copy, landing match, budget rules."
 ---
 
 # Google Ads

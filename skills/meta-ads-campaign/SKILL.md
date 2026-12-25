@@ -1,6 +1,6 @@
 ---
 name: meta-ads-campaign
-description: Plan a Meta Ads lead-generation campaign: structure, angles, creative, budget rules.
+description: "Plan a Meta Ads lead-generation campaign: structure, angles, creative, budget rules."
 ---
 
 # Meta Ads Campaign

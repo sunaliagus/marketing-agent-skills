@@ -1,6 +1,6 @@
 ---
 name: content-calendar
-description: Turn one core idea into a 30-day multi-channel content calendar.
+description: "Turn one core idea into a 30-day multi-channel content calendar."
 ---
 
 # Content Calendar

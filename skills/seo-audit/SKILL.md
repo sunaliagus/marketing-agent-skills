@@ -1,6 +1,6 @@
 ---
 name: seo-audit
-description: Run a technical and content SEO audit with prioritized, evidence-based fixes.
+description: "Run a technical and content SEO audit with prioritized, evidence-based fixes."
 ---
 
 # Seo Audit

@@ -1,6 +1,6 @@
 ---
 name: analytics-report
-description: Turn GA4 and Search Console data into a decision report, not a chart dump.
+description: "Turn GA4 and Search Console data into a decision report, not a chart dump."
 ---
 
 # Analytics Report

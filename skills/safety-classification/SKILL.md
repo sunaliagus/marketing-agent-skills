@@ -1,6 +1,6 @@
 ---
 name: safety-classification
-description: Classify AI content safety: categories, severity, escalation, publication-safe examples.
+description: "Classify AI content safety: categories, severity, escalation, publication-safe examples."
 ---
 
 # Safety Classification

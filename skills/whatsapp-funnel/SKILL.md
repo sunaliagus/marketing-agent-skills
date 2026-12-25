@@ -1,6 +1,6 @@
 ---
 name: whatsapp-funnel
-description: Design WhatsApp click-to-chat funnels: entry, qualification, follow-up, closing.
+description: "Design WhatsApp click-to-chat funnels: entry, qualification, follow-up, closing."
 ---
 
 # Whatsapp Funnel

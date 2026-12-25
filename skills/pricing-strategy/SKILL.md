@@ -1,6 +1,6 @@
 ---
 name: pricing-strategy
-description: Design pricing: tiers, anchoring, discounts, and price testing.
+description: "Design pricing: tiers, anchoring, discounts, and price testing."
 ---
 
 # Pricing Strategy

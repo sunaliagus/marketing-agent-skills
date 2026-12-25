@@ -1,6 +1,6 @@
 ---
 name: tiktok-shop
-description: Plan TikTok Shop product listings and short-video selling content.
+description: "Plan TikTok Shop product listings and short-video selling content."
 ---
 
 # Tiktok Shop

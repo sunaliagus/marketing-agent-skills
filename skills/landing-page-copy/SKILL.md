@@ -1,6 +1,6 @@
 ---
 name: landing-page-copy
-description: Write conversion-focused landing page copy with hook, proof, and objection handling.
+description: "Write conversion-focused landing page copy with hook, proof, and objection handling."
 ---
 
 # Landing Page Copy

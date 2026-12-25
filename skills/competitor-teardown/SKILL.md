@@ -1,6 +1,6 @@
 ---
 name: competitor-teardown
-description: Ethically analyze competitors: offer, funnel, creative, and gaps you can win.
+description: "Ethically analyze competitors: offer, funnel, creative, and gaps you can win."
 ---
 
 # Competitor Teardown

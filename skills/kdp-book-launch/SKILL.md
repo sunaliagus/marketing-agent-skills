@@ -1,6 +1,6 @@
 ---
 name: kdp-book-launch
-description: Prepare an Amazon KDP launch: metadata, categories, keywords, and launch checklist.
+description: "Prepare an Amazon KDP launch: metadata, categories, keywords, and launch checklist."
 ---
 
 # Kdp Book Launch

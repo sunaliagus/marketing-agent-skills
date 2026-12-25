@@ -1,6 +1,6 @@
 ---
 name: calibration
-description: Run rater calibration: gold sets, agreement metrics, drift checks.
+description: "Run rater calibration: gold sets, agreement metrics, drift checks."
 ---
 
 # Calibration
