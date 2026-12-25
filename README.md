@@ -1,5 +1,7 @@
 # Marketing Skills for AI Agents
 
+[![CI](https://github.com/sunaliagus/marketing-agent-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/sunaliagus/marketing-agent-skills/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Teach your AI agent to do marketing like a 10-year specialist — SEO, ads, funnels, content, and launches.**
 
 A pack of 12 production-ready [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, and any agent that reads skills. Each skill is a step-by-step playbook with checklists, templates, quality gates, and anti-patterns — distilled from real campaigns, not theory.
@@ -30,6 +32,12 @@ Copy the `skills/` folder into your agent's skills directory, e.g.:
 - Project-local: `.claude/skills/` in your repo
 
 Or clone: `git clone https://github.com/sunaliagus/marketing-agent-skills`
+
+One-command install (Claude Code):
+```bash
+git clone https://github.com/sunaliagus/marketing-agent-skills && cd marketing-agent-skills && ./install.sh
+```
+`install.sh` copies skills to `~/.claude/skills/` (pass a target dir as argument for Codex/other agents).
 
 ## Included tools
 - `scripts/skill-lint.js` — validate every SKILL.md (frontmatter, sections, length)
