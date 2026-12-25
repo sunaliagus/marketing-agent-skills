@@ -53,6 +53,8 @@ git clone https://github.com/sunaliagus/marketing-agent-skills && cd marketing-a
 ```
 `install.sh` copies skills to `~/.claude/skills/` (pass a target dir as argument for Codex/other agents).
 
+Step-by-step install, connect, and usage guide: [INSTALL.md](INSTALL.md)
+
 ## Included tools
 - `scripts/skill-lint.js` — validate every SKILL.md (frontmatter, sections, length)
 - `scripts/seo-check.js` — quick on-page SEO checks for a local HTML file
