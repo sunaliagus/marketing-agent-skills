@@ -2,7 +2,7 @@
 
 **Ajari AI agent-mu marketing seperti spesialis 10 tahun — SEO, iklan, funnel, konten, dan launching.**
 
-23 Agent Skills siap pakai untuk Claude Code, Codex, Cursor, dan agent lain: 12 marketing inti, 8 channel/growth, 3 AI evaluation. Setiap skill berisi proses langkah demi langkah, quality gate, dan anti-patterns.
+40 Agent Skills siap pakai untuk Claude Code, Codex, Cursor, dan agent lain: 12 marketing inti, 8 channel/growth, 3 AI evaluation. Setiap skill berisi proses langkah demi langkah, quality gate, dan anti-patterns.
 
 ## Instalasi
 ```bash

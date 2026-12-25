@@ -4,14 +4,14 @@
 
 **Teach your AI agent to do marketing like a 10-year specialist — SEO, ads, funnels, content, and launches.**
 
-A pack of 23 production-ready [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, and any agent that reads skills. Each skill is a step-by-step playbook with checklists, templates, quality gates, and anti-patterns — distilled from real campaigns, not theory.
+A pack of 40 production-ready [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, and any agent that reads skills. Each skill is a step-by-step playbook with checklists, templates, quality gates, and anti-patterns — distilled from real campaigns, not theory.
 
 ![Demo: install and use a skill](demo.gif)
 
 ## Why this exists
 Coding agents got skills. Marketers got prompts. Prompts forget; skills execute a process. These skills make an agent audit before it writes, measure before it spends, and check quality before it ships.
 
-## The 23 skills
+## The 40 skills
 | Skill | What your agent learns to do |
 |---|---|
 | `seo-audit` | Technical + content SEO audit with prioritized fixes |
@@ -38,6 +38,24 @@ Coding agents got skills. Marketers got prompts. Prompts forget; skills execute 
 | `rubric-design` | AI evaluation rubrics with anchors |
 | `calibration` | Gold sets, kappa, drift checks |
 | `safety-classification` | Safety taxonomy, severity, escalation |
+
+| `ab-test-planner` | See skill file |
+| `affiliate-program` | See skill file |
+| `ai-content-policy` | See skill file |
+| `app-store-optimization` | See skill file |
+| `blog-seo-writing` | See skill file |
+| `case-study` | See skill file |
+| `community-building` | See skill file |
+| `crm-automation` | See skill file |
+| `influencer-outreach` | See skill file |
+| `instagram-reels` | See skill file |
+| `local-seo` | See skill file |
+| `podcast-growth` | See skill file |
+| `press-release` | See skill file |
+| `product-hunt-launch` | See skill file |
+| `shopify-store` | See skill file |
+| `survey-research` | See skill file |
+| `x-twitter-growth` | See skill file |
 
 Languages: [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [العربية](README.ar.md) · [日本語](README.ja.md)
 

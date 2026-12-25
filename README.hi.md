@@ -2,7 +2,7 @@
 
 **अपने AI agent को 10 साल के विशेषज्ञ की तरह मार्केटिंग सिखाएं — SEO, विज्ञापन, फ़नल, कंटेंट और लॉन्च।**
 
-Claude Code, Codex, Cursor और अन्य agents के लिए 23 production-ready Agent Skills: 12 core marketing, 8 channel/growth, 3 AI evaluation। हर skill में step-by-step process, quality gate और anti-patterns हैं।
+Claude Code, Codex, Cursor और अन्य agents के लिए 40 production-ready Agent Skills: 12 core marketing, 8 channel/growth, 3 AI evaluation। हर skill में step-by-step process, quality gate और anti-patterns हैं।
 
 ## इंस्टॉल
 ```bash

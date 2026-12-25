@@ -2,7 +2,7 @@
 
 **Enseña a tu agente de IA marketing como un especialista de 10 años: SEO, anuncios, embudos, contenido y lanzamientos.**
 
-23 Agent Skills listas para Claude Code, Codex, Cursor y otros agentes: 12 de marketing central, 8 de canales/crecimiento y 3 de evaluación de IA, con proceso paso a paso, control de calidad y antipatrones.
+40 Agent Skills listas para Claude Code, Codex, Cursor y otros agentes: 12 de marketing central, 8 de canales/crecimiento y 3 de evaluación de IA, con proceso paso a paso, control de calidad y antipatrones.
 
 ## Instalación
 ```bash
