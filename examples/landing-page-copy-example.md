@@ -1,7 +1,6 @@
-# Example: landing-page-copy
+# Example output: landing-page-copy
 
-**Request:** "Help me with landing page copy for my product."
+Headline variants: 1) '7 AI tools. One studio. Your keys.' 2) 'Stop paying for 5 subscriptions to create content.' CTA: 'Start free — no card'.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/landing-page-copy/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

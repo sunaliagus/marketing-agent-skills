@@ -1,7 +1,6 @@
-# Example: etsy-listing-seo
+# Example output: etsy-listing-seo
 
-**Request:** "Help me with etsy listing seo for my product."
+Title starts 'Pinterest Pin Templates for Etsy Sellers — 30 Canva Editable'; 13 long-tail tags; hero photo = real preview; license terms in description.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/etsy-listing-seo/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

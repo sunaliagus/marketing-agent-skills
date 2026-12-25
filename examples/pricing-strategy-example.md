@@ -1,7 +1,6 @@
-# Example: pricing-strategy
+# Example output: pricing-strategy
 
-**Request:** "Help me with pricing strategy for my product."
+Tiers $9/$19/$39, anchor $39, launch discount time-boxed, margin floor checked, price test one variable.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/pricing-strategy/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

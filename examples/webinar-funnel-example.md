@@ -1,7 +1,6 @@
-# Example: webinar-funnel
+# Example output: webinar-funnel
 
-**Request:** "Help me with webinar funnel for my product."
+Registration promise + agenda; reminders email+WhatsApp; teach 30m, offer stack, honest replay deadline.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/webinar-funnel/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

@@ -1,7 +1,6 @@
-# Example: safety-classification
+# Example output: safety-classification
 
-**Request:** "Help me with safety classification for my product."
+Category/severity/action matrix; borderline synthetic examples; high severity → escalate; double-label 10% sample.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/safety-classification/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

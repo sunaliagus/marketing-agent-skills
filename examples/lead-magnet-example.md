@@ -1,7 +1,6 @@
-# Example: lead-magnet
+# Example output: lead-magnet
 
-**Request:** "Help me with lead magnet for my product."
+'30 AI Prompts for KDP & Etsy' checklist PDF; landing: one promise, 3 bullets, email field; delivery + nurture email written together.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/lead-magnet/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

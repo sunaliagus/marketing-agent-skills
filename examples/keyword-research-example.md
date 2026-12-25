@@ -1,7 +1,6 @@
-# Example: keyword-research
+# Example output: keyword-research
 
-**Request:** "Help me with keyword research for my product."
+Cluster: 'ai evaluation jobs' (transactional) → /jobs page; 'what is rubric design' (informational) → blog; 'ai rater calibration guide' (commercial) → toolkit landing.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/keyword-research/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

@@ -1,7 +1,6 @@
-# Example: kdp-book-launch
+# Example output: kdp-book-launch
 
-**Request:** "Help me with kdp book launch for my product."
+Title promise + keyword clarity; 7 backend phrases readers search; leaf categories; proof copy ordered; no review buying, AI disclosure set.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/kdp-book-launch/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

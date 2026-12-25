@@ -1,7 +1,6 @@
-# Example: tiktok-shop
+# Example output: tiktok-shop
 
-**Request:** "Help me with tiktok shop for my product."
+Hook 0-2s: 'Stop designing pins one by one.' Demo 30 templates in 20s, price anchor, comment CTA. No fake scarcity.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/tiktok-shop/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

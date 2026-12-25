@@ -1,7 +1,6 @@
-# Example: google-ads
+# Example output: google-ads
 
-**Request:** "Help me with google ads for my product."
+Intent groups: brand, competitor-alternative, problem-aware. RSA: 12 headlines, 4 descriptions. Negatives: free, jobs, diy. CPL kill rule set.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/google-ads/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

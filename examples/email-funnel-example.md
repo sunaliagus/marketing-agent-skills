@@ -1,7 +1,6 @@
-# Example: email-funnel
+# Example output: email-funnel
 
-**Request:** "Help me with email funnel for my product."
+Day 0 Welcome: deliver magnet + one quick win. Day 2 Teach: biggest mistake. Day 4 Proof: case/story. Day 6 Offer: honest deadline, one CTA.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/email-funnel/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

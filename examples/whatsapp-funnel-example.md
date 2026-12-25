@@ -1,7 +1,6 @@
-# Example: whatsapp-funnel
+# Example output: whatsapp-funnel
 
-**Request:** "Help me with whatsapp funnel for my product."
+Click-to-chat prefilled 'Hi, I want the free prompts'; 3 qualification questions; follow-up day 0/1/3/7, opt-in only.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/whatsapp-funnel/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

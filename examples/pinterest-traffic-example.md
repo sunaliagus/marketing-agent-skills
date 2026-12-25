@@ -1,7 +1,6 @@
-# Example: pinterest-traffic
+# Example output: pinterest-traffic
 
-**Request:** "Help me with pinterest traffic for my product."
+Boards by cluster: 'Etsy SEO Tips', 'KDP Launch'; fresh pins 1000x1500, keyword titles, each pin → matching listing.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/pinterest-traffic/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

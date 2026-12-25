@@ -1,7 +1,6 @@
-# Example: brand-voice
+# Example output: brand-voice
 
-**Request:** "Help me with brand voice for my product."
+Voice: direct, warm, no hype. Do: 'ship', 'honest numbers'. Don't: 'revolutionary', 'guaranteed'. Before/after rewrites included.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/brand-voice/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

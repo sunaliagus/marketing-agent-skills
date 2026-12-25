@@ -1,7 +1,6 @@
-# Example: competitor-teardown
+# Example output: competitor-teardown
 
-**Request:** "Help me with competitor teardown for my product."
+Table of offer/price/funnel for 3 rivals; repeated creative angle = 'save time'; gap: no BYOK option for price-sensitive creators.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/competitor-teardown/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

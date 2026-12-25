@@ -6,6 +6,8 @@
 
 A pack of 23 production-ready [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, and any agent that reads skills. Each skill is a step-by-step playbook with checklists, templates, quality gates, and anti-patterns — distilled from real campaigns, not theory.
 
+![Demo: install and use a skill](demo.gif)
+
 ## Why this exists
 Coding agents got skills. Marketers got prompts. Prompts forget; skills execute a process. These skills make an agent audit before it writes, measure before it spends, and check quality before it ships.
 

@@ -1,7 +1,6 @@
-# Example: rubric-design
+# Example output: rubric-design
 
-**Request:** "Help me with rubric design for my product."
+Criterion Accuracy 1-5 with anchors; critical failure: fabricated citation → cap at 2. Pilot agreement measured before scaling.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/rubric-design/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

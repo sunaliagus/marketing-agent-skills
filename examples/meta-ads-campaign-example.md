@@ -1,7 +1,6 @@
-# Example: meta-ads-campaign
+# Example output: meta-ads-campaign
 
-**Request:** "Help me with meta ads campaign for my product."
+Angles: Pain (follow-up takes days), Outcome (reply in 5 min), Proof (real screenshot). Kill: spend 2x target CPL, 0 leads → pause. Scale: +20%/day while CPL holds.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/meta-ads-campaign/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.

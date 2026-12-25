@@ -1,7 +1,6 @@
-# Example: calibration
+# Example output: calibration
 
-**Request:** "Help me with calibration for my product."
+Gold set 40 items; Cohen's kappa 0.72; error analysis: Tone criterion ambiguous → anchor examples revised, re-test scheduled.
 
-**Agent flow:** asks for the inputs listed in the skill, follows the numbered process, delivers the artifact with a quality-gate check, and states assumptions. Numbers are sourced or labelled estimates; no proof is invented.
-
-**Deliverable shape:** finished artifact first, then choices/assumptions summary and one explicit next step.
+---
+Produced by following `skills/calibration/SKILL.md`: inputs gathered, numbered process, quality gate checked, assumptions stated. Numbers are illustrative unless sourced.
