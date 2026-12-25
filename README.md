@@ -4,12 +4,12 @@
 
 **Teach your AI agent to do marketing like a 10-year specialist — SEO, ads, funnels, content, and launches.**
 
-A pack of 12 production-ready [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, and any agent that reads skills. Each skill is a step-by-step playbook with checklists, templates, quality gates, and anti-patterns — distilled from real campaigns, not theory.
+A pack of 23 production-ready [Agent Skills](https://agentskills.io) (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI, and any agent that reads skills. Each skill is a step-by-step playbook with checklists, templates, quality gates, and anti-patterns — distilled from real campaigns, not theory.
 
 ## Why this exists
 Coding agents got skills. Marketers got prompts. Prompts forget; skills execute a process. These skills make an agent audit before it writes, measure before it spends, and check quality before it ships.
 
-## The 12 skills
+## The 23 skills
 | Skill | What your agent learns to do |
 |---|---|
 | `seo-audit` | Technical + content SEO audit with prioritized fixes |
@@ -24,6 +24,20 @@ Coding agents got skills. Marketers got prompts. Prompts forget; skills execute 
 | `lead-magnet` | Lead magnet design + landing + delivery flow |
 | `analytics-report` | GA4/Search Console report with decisions, not charts |
 | `competitor-teardown` | Ethical competitor analysis: offer, funnel, creative |
+
+| `google-ads` | Search campaigns: intent, copy, budget rules |
+| `tiktok-shop` | Shop listings + short-video selling |
+| `pinterest-traffic` | Searchable pins that drive traffic |
+| `youtube-script` | Retention-first scripts and Shorts hooks |
+| `whatsapp-funnel` | Click-to-chat qualification and follow-up |
+| `pricing-strategy` | Tiers, anchoring, discount and test rules |
+| `brand-voice` | Voice definition and consistency checks |
+| `webinar-funnel` | Registration to replay, honestly |
+| `rubric-design` | AI evaluation rubrics with anchors |
+| `calibration` | Gold sets, kappa, drift checks |
+| `safety-classification` | Safety taxonomy, severity, escalation |
+
+Languages: [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [हिन्दी](README.hi.md) · [中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [العربية](README.ar.md) · [日本語](README.ja.md)
 
 ## Install
 Copy the `skills/` folder into your agent's skills directory, e.g.:
