@@ -87,3 +87,11 @@ Step-by-step install, connect, and usage guide: [INSTALL.md](INSTALL.md)
 Sunali Agus Eko Purnomo — 10+ years digital marketing, web development, AI training/evaluation and automation. https://sunaliagus.github.io
 
 MIT License.
+
+## Open to Remote Work
+
+I'm Sunali Agus Eko Purnomo — 10+ years in digital marketing, AI training, AI evaluation, and AI automation. Open to remote roles and freelance projects worldwide, ready to start immediately, 40+ hours/week.
+
+- Email: sunali.agus313@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sunaliagus/
+- Portfolio: https://sunaliagus.github.io/
